@@ -148,3 +148,4 @@ License & contacts
 Notes
 - This README is intentionally opinionated to help you move fast. It is easily adjustable to your preferred stack (Python vs Node) and your production constraints (cloud LLMs vs on-prem).
 - Replace placeholder values (example envs, emails, license) with your organization-specific choices.
+https://assist-ai-flow-70.lovable.app/
